@@ -1,9 +1,23 @@
 {
-  "last_refresh_utc": "2026-12-17T14:52:11.200714+00:00",
-  "completed_utc": "2026-12-17T14:52:18.108548+00:00",
-  "data_through": "2026-12-16",
-  "total_rows_added": 0,
-  "tickers_updated": [],
+  "last_refresh_utc": "2026-12-18T14:40:58.672080+00:00",
+  "completed_utc": "2026-12-18T14:41:05.502789+00:00",
+  "data_through": "2026-12-18",
+  "total_rows_added": 26,
+  "tickers_updated": [
+    "SPY",
+    "VIX",
+    "XLB",
+    "XLC",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLRE",
+    "XLU",
+    "XLV",
+    "XLY"
+  ],
   "index_regimes_succeeded": [
     "SPY",
     "QQQ",
@@ -11,6 +25,6 @@
     "IWM"
   ],
   "index_regimes_failed": [],
-  "pipeline_duration_seconds": 6.9,
+  "pipeline_duration_seconds": 6.8,
   "success": true
 }
