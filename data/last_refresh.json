@@ -1,8 +1,8 @@
 {
-  "last_refresh_utc": "2026-12-18T14:40:58.672080+00:00",
-  "completed_utc": "2026-12-18T14:41:05.502789+00:00",
-  "data_through": "2026-12-18",
-  "total_rows_added": 26,
+  "last_refresh_utc": "2026-12-21T17:35:03.476914+00:00",
+  "completed_utc": "2026-12-21T17:35:13.034781+00:00",
+  "data_through": "2026-12-21",
+  "total_rows_added": 13,
   "tickers_updated": [
     "SPY",
     "VIX",
@@ -25,6 +25,6 @@
     "IWM"
   ],
   "index_regimes_failed": [],
-  "pipeline_duration_seconds": 6.8,
+  "pipeline_duration_seconds": 9.6,
   "success": true
 }
