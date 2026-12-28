@@ -1,7 +1,7 @@
 {
-  "last_refresh_utc": "2026-12-25T15:28:31.888208+00:00",
-  "completed_utc": "2026-12-25T15:28:40.610786+00:00",
-  "data_through": "2026-12-24",
+  "last_refresh_utc": "2026-12-28T18:33:28.863061+00:00",
+  "completed_utc": "2026-12-28T18:33:39.445178+00:00",
+  "data_through": "2026-12-28",
   "total_rows_added": 13,
   "tickers_updated": [
     "SPY",
@@ -25,6 +25,6 @@
     "IWM"
   ],
   "index_regimes_failed": [],
-  "pipeline_duration_seconds": 8.7,
+  "pipeline_duration_seconds": 10.6,
   "success": true
 }
